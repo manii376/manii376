@@ -22,3 +22,13 @@ Here are some ideas to get you started:
 </p>
 
 <p align="center"><sub>Generated daily by <a href="https://github.com/Dasmat13/git-world-action">GitWorld Engine</a></sub></p>
+
+## Pac-Man Contribution Graph
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/manii376/manii376/main/dist/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/manii376/manii376/main/dist/pacman-contribution-graph.svg" />
+    <img alt="Pac-Man eating my GitHub contribution graph" src="https://raw.githubusercontent.com/manii376/manii376/main/dist/pacman-contribution-graph.svg" />
+  </picture>
+</p>
